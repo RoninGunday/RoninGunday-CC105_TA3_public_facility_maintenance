@@ -1,0 +1,7 @@
+# compiled files
+*.exe
+*.o
+smartcity
+a.out
+# VS Code
+.vscode/
