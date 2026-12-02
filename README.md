@@ -1,5 +1,5 @@
 # Smart City Infrastructure and Resource Management System
-**CC105 Data Structure - Terminal Assessment 3 - Group 3: Public Facility Maintenance**
+**CC105 Data Structure - Terminal Assessment 3 - Ronin Gunday: Public Facility Maintenance**
 
 A C++17 console application that helps a municipal facilities coordinator find
 assets (air conditioners, water pumps, electrical panels), prioritize service
@@ -50,6 +50,3 @@ g++ -std=c++17 -g -fsanitize=address -o smartcity_asan src/main.cpp src/Asset.cp
 - 11 assets; IDs 103 and 113 collide in the hash table
 - 6 requests; R2 and R4 both urgency 5 (R2 first); R5 is at isolated location G
 - BFS check: A to F = A -> B -> D -> E -> F (4 links); A to G = unreachable
-
-## Group members
-(Add names and contributions here)
