@@ -1,0 +1,13 @@
+# assetId|urgency (request ID and arrival order are assigned automatically)
+# R1 routine air filter replacement
+104|2
+# R2 urgent water pump outage at Civic Hall
+103|5
+# R3
+105|3
+# R4 equal urgency 5 as R2 (reachable) - R2 must be served first
+107|5
+# R5 asset at Closed Annex G (unreachable)
+110|4
+# R6 routine
+101|2

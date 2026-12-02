@@ -1,0 +1,8 @@
+# letter|name  (Group 3 - Public Facility Maintenance)
+A|Facilities Office
+B|Main Library
+C|Sports Center
+D|Civic Hall
+E|Community Center
+F|Archive Building
+G|Closed Annex

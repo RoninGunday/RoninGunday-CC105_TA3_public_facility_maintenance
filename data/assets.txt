@@ -1,0 +1,13 @@
+# id|name|location|status
+# IDs 103 and 113 collide in the hash table (both give index 3)
+101|Air Conditioner|B|Operational
+102|Electrical Panel|C|Operational
+103|Water Pump|D|Needs Repair
+104|Air Conditioner|C|Operational
+105|Electrical Panel|E|Operational
+106|Water Pump|B|Operational
+107|Air Conditioner|F|Operational
+108|Electrical Panel|A|Operational
+109|Water Pump|E|Operational
+110|Air Conditioner|G|Operational
+113|Electrical Panel|D|Operational
